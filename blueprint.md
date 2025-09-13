@@ -8,18 +8,19 @@ This is a simple Angular application.
 
 *   **HelloWorld Component**: Displays a simple "¡Hola mundo!" message.
 *   **HighlightText Component**: A component that can be used as an attribute to highlight text.
+*   **FancyBox Component**: A component that displays a blue bordered box.
 
-## Current Task: Add "FancyBox" component
+## Current Task: Add "InputChecker" component
 
 ### Plan
 
-1.  **Create `FancyBox` component**: Generate a new standalone component at `src/app/fancy-box/fancy-box.component.ts`.
+1.  **Create `InputChecker` component**: Generate a new standalone component at `src/app/input-checker/input-checker.component.ts`.
 2.  **Implement Component Logic**:
-    *   Set the selector to `.fancy-box`.
-    *   Use the template `<div style="border: 2px solid blue; padding: 10px">Caja bonita</div>`.
+    *   Set the selector to `input:not([type="password"])`.
+    *   Use the template `<p>Este input NO es contraseña</p>`.
     *   Apply `ChangeDetectionStrategy.OnPush`.
 3.  **Integrate into `AppComponent`**:
-    *   Import `FancyBox` component into `src/app/app.ts`.
-    *   Add `FancyBox` to the `imports` array of `AppComponent`.
+    *   Import `InputChecker` component into `src/app/app.ts`.
+    *   Add `InputChecker` to the `imports` array of `AppComponent`.
 4.  **Update `AppComponent` Template**:
-    *   Add a `div` with the `fancy-box` class to `src/app/app.html` to display the new component.
+    *   Add `<input type="text">` and `<input type="password">` to `src/app/app.html` to demonstrate the new component.
