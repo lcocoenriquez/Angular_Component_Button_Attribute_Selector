@@ -7,20 +7,19 @@ This is a simple Angular application.
 ## Style, Design, and Features
 
 *   **HelloWorld Component**: Displays a simple "¡Hola mundo!" message.
-*   **HighlightText Component**: A component that can be used as an attribute to highlight text.
+*   **HighlightText Directive**: A directive that can be used as an attribute to highlight text.
 *   **FancyBox Component**: A component that displays a blue bordered box.
+*   **InputChecker Directive**: A directive that adds a message next to any `<input>` that is not of type `password`.
 
-## Current Task: Fix "InputChecker" to display message
+## Current Task: Add a custom reset button component
 
 ### Plan
 
-1.  **Identify Issue**: The `InputChecker` component's template does not render because `<input>` elements are void and cannot contain child content.
-2.  **Convert to Directive**: Change `InputChecker` from a `@Component` to a `@Directive` which is the correct way to add behavior or additional DOM elements alongside a host element.
-3.  **Create `InputChecker` directive**: Modify the file `src/app/input-checker/input-checker.component.ts` and rename it to `src/app/input-checker/input-checker.directive.ts`.
-4.  **Implement Directive Logic**:
-    *   Use the same selector `input:not([type="password"])`.
-    *   Use `ElementRef` and `Renderer2` to programmatically create the `<p>` element and insert it after the host `<input>` element.
-    *   Make the directive standalone.
-5.  **Integrate into `AppComponent`**:
-    *   Update the import in `src/app/app.ts` to import the `InputChecker` directive.
-6.  **Verify**: The `app.html` remains the same. Run a build to ensure it works.
+1.  **Create `ResetButton` Component**: Create a new standalone component at `src/app/reset-button/reset-button.component.ts`.
+    *   Use the selector `button[type="reset"]` to target reset buttons.
+    *   Ensure it uses `ChangeDetectionStrategy.OnPush`.
+    *   Add the template `<p>Este es un botón de reset personalizado</p>`.
+2.  **Integrate into `AppComponent`**:
+    *   Update `src/app/app.ts` to import the new `ResetButton` component.
+    *   Update `src/app/app.html` to add a `<button type="reset"></button>` element.
+3.  **Verify**: Run `ng build` to confirm the application builds correctly.
