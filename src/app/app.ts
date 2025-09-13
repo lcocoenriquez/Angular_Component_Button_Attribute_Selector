@@ -5,10 +5,11 @@ import { FancyBox } from './fancy-box/fancy-box.component';
 import { InputChecker } from './input-checker/input-checker.directive';
 import { ResetButton } from './reset-button/reset-button.component';
 import { AlertBox } from './alert-box/alert-box.component';
+import { UserCard } from './user-card/user-card.component';
 
 @Component({
   selector: 'app-root',
-  imports: [HelloWorld, HighlightText, FancyBox, InputChecker, ResetButton, AlertBox],
+  imports: [HelloWorld, HighlightText, FancyBox, InputChecker, ResetButton, AlertBox, UserCard],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

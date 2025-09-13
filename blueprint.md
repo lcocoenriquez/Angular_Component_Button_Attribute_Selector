@@ -11,16 +11,17 @@ This is a simple Angular application.
 *   **FancyBox Component**: A component that displays a blue bordered box.
 *   **InputChecker Directive**: A directive that adds a message next to any `<input>` that is not of type `password`.
 *   **ResetButton Component**: A component that enhances any `<button type="reset">`.
+*   **AlertBox Component**: A flexible component that can be used as an element (`<alert-box>`) or an attribute (`[alert]`).
 
-## Current Task: Add a flexible alert component
+## Current Task: Add a UserCard component
 
 ### Plan
 
-1.  **Create `AlertBox` Component**: Create a new standalone component at `src/app/alert-box/alert-box.component.ts`.
-    *   Use the selector `alert-box, [alert]` to allow for both element and attribute usage.
+1.  **Create `UserCard` Component**: Create a new standalone component at `src/app/user-card/user-card.component.ts`.
+    *   Use the selector `app-user-card`.
     *   Ensure it uses `ChangeDetectionStrategy.OnPush`.
-    *   Add the template `<div style="color: red">⚠ Alerta</div>`.
+    *   Add the template `<p>Tarjeta de usuario</p>`.
 2.  **Integrate into `AppComponent`**:
-    *   Update `src/app/app.ts` to import the new `AlertBox` component.
-    *   Update `src/app/app.html` to include both `<alert-box></alert-box>` and `<div alert></div>` to demonstrate both selectors.
+    *   Update `src/app/app.ts` to import the new `UserCard` component.
+    *   Update `src/app/app.html` to include the `<app-user-card></app-user-card>` element.
 3.  **Verify**: Run `ng build` to confirm the application builds correctly.
